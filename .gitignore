@@ -13,3 +13,5 @@ config.ini
 
 # Logs
 *.log
+
+last_run.txt
