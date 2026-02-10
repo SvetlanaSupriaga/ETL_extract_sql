@@ -1,0 +1,15 @@
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Archivos de datos
+*.csv
+*.xlsx
+*.json
+
+# Configuraciones sensibles
+.env
+config.ini
+
+# Logs
+*.log
